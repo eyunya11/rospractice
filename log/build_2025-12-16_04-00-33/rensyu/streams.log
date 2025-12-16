@@ -1,0 +1,13 @@
+[0.021s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16
+[0.090s] [35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[0.090s] [35m[1mConsolidate compiler generated dependencies of target rensyu_recive[0m
+[0.124s] [ 50%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[0.124s] [ 75%] Built target rensyu_send
+[2.309s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In member function ‘[01m[Kvoid rensyuRecive::topic_callback(const String&) const[m[K’:
+[2.309s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:65:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kconst char*[m[K’ and ‘[01m[K<unresolved overloaded function type>[m[K’ to binary ‘[01m[Koperator<<[m[K’
+[2.309s]    22 |     std::cout << "データが受信されました: %s", [01;31m[Kmsg.data.c_str() << std::endl[m[K;
+[2.309s]       |                                                [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+[3.765s] gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1
+[3.766s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2
+[3.766s] gmake: *** [Makefile:146: all] Error 2
+[3.769s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '2': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16

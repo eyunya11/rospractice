@@ -1,0 +1,28 @@
+[35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[35m[1mConsolidate compiler generated dependencies of target rensyu_recive[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable rensyu_send[0m
+[ 75%] Built target rensyu_send
+[100%] [32m[1mLinking CXX executable rensyu_recive[0m
+[100%] Built target rensyu_recive
+-- Install configuration: ""
+-- Installing: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send
+-- Set runtime path of "/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send" to ""
+-- Installing: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive
+-- Set runtime path of "/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive" to ""
+-- Installing: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/package_run_dependencies/rensyu
+-- Installing: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/parent_prefix_path/rensyu
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.sh
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.dsv
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.sh
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.dsv
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.bash
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.sh
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.zsh
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.dsv
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/package.dsv
+-- Installing: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/packages/rensyu
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig.cmake
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig-version.cmake
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/package.xml

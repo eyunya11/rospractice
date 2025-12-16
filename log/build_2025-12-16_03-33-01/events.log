@@ -1,0 +1,219 @@
+[0.000000] (-) TimerEvent: {}
+[0.000231] (rensyu) JobQueued: {'identifier': 'rensyu', 'dependencies': OrderedDict()}
+[0.000267] (rensyu) JobStarted: {'identifier': 'rensyu'}
+[0.017319] (rensyu) JobProgress: {'identifier': 'rensyu', 'progress': 'cmake'}
+[0.018307] (rensyu) Command: {'cmd': ['/usr/bin/cmake', '/rosProjects/rensyu', '-DCMAKE_INSTALL_PREFIX=/rosProjects/rensyu/install/rensyu'], 'cwd': '/rosProjects/rensyu/build/rensyu', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,75,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '\\#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/rosProjects/rensyu/src'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_HIGHLIGHT', '\\#DD4814'), ('BYOBU_ACCENT', '\\#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '\\#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--2NADKu5o'), ('PWD', '/rosProjects/rensyu/build/rensyu'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%1'), ('CMAKE_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('BYOBU_TTY', '/dev/pts/0')]), 'shell': False}
+[0.098913] (-) TimerEvent: {}
+[0.199428] (-) TimerEvent: {}
+[0.299920] (-) TimerEvent: {}
+[0.321628] (rensyu) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400108] (-) TimerEvent: {}
+[0.413169] (rensyu) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.433993] (rensyu) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.500750] (-) TimerEvent: {}
+[0.599536] (rensyu) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.600838] (-) TimerEvent: {}
+[0.608626] (rensyu) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.610800] (rensyu) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.611668] (rensyu) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.618212] (rensyu) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.701059] (-) TimerEvent: {}
+[0.801523] (-) TimerEvent: {}
+[0.858240] (rensyu) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.867040] (rensyu) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.867456] (rensyu) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.868041] (rensyu) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.879710] (rensyu) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.901714] (-) TimerEvent: {}
+[1.002208] (-) TimerEvent: {}
+[1.102694] (-) TimerEvent: {}
+[1.115612] (rensyu) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.202865] (-) TimerEvent: {}
+[1.298506] (rensyu) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.302988] (-) TimerEvent: {}
+[1.389848] (rensyu) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.400857] (rensyu) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.403122] (-) TimerEvent: {}
+[1.419486] (rensyu) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.446361] (rensyu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.477962] (rensyu) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.503255] (-) TimerEvent: {}
+[1.567048] (rensyu) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.572895] (rensyu) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.603476] (-) TimerEvent: {}
+[1.704028] (-) TimerEvent: {}
+[1.790573] (rensyu) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.804107] (-) TimerEvent: {}
+[1.904506] (-) TimerEvent: {}
+[1.924686] (rensyu) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.001139] (rensyu) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.004681] (-) TimerEvent: {}
+[2.027665] (rensyu) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.104866] (-) TimerEvent: {}
+[2.139706] (rensyu) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.140252] (rensyu) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.205028] (-) TimerEvent: {}
+[2.248282] (rensyu) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.249113] (rensyu) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.305191] (-) TimerEvent: {}
+[2.354419] (rensyu) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.405409] (-) TimerEvent: {}
+[2.467700] (rensyu) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.467965] (rensyu) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.468050] (rensyu) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.470577] (rensyu) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.477785] (rensyu) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.477923] (rensyu) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.478951] (rensyu) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.480457] (rensyu) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.490030] (rensyu) StdoutLine: {'line': b'-- Generating done\n'}
+[2.492983] (rensyu) StdoutLine: {'line': b'-- Build files have been written to: /rosProjects/rensyu/build/rensyu\n'}
+[2.502413] (rensyu) CommandEnded: {'returncode': 0}
+[2.503327] (rensyu) JobProgress: {'identifier': 'rensyu', 'progress': 'build'}
+[2.504842] (rensyu) Command: {'cmd': ['/usr/bin/cmake', '--build', '/rosProjects/rensyu/build/rensyu', '--', '-j16', '-l16'], 'cwd': '/rosProjects/rensyu/build/rensyu', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,75,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '\\#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/rosProjects/rensyu/src'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_HIGHLIGHT', '\\#DD4814'), ('BYOBU_ACCENT', '\\#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '\\#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--2NADKu5o'), ('PWD', '/rosProjects/rensyu/build/rensyu'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%1'), ('CMAKE_PREFIX_PATH', '/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('BYOBU_TTY', '/dev/pts/0')]), 'shell': False}
+[2.505483] (-) TimerEvent: {}
+[2.559089] (rensyu) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o\x1b[0m\n'}
+[2.559513] (rensyu) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o\x1b[0m\n'}
+[2.605637] (-) TimerEvent: {}
+[2.706074] (-) TimerEvent: {}
+[2.806496] (-) TimerEvent: {}
+[2.906932] (-) TimerEvent: {}
+[3.007401] (-) TimerEvent: {}
+[3.107836] (-) TimerEvent: {}
+[3.208285] (-) TimerEvent: {}
+[3.308746] (-) TimerEvent: {}
+[3.409171] (-) TimerEvent: {}
+[3.509517] (-) TimerEvent: {}
+[3.609864] (-) TimerEvent: {}
+[3.710218] (-) TimerEvent: {}
+[3.810584] (-) TimerEvent: {}
+[3.910929] (-) TimerEvent: {}
+[4.011374] (-) TimerEvent: {}
+[4.111742] (-) TimerEvent: {}
+[4.191640] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KrensyuSend::rensyuSend()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.191898] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:16:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSender\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.191994] (rensyu) StderrLine: {'line': b'   16 |             \x1b[01;31m\x1b[KSender\x1b[m\x1b[K = this -> create_publisher<std_msgs::msg::String>("rensyu",10);\n'}
+[4.192071] (rensyu) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.195525] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KrensyuRecive::rensyuRecive()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.195696] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:14:68:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K_1\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.195800] (rensyu) StderrLine: {'line': b'   14 |       "rensyu", 10, std::bind(&rensyuRecive::topic_callback, this, \x1b[01;31m\x1b[K_1\x1b[m\x1b[K));\n'}
+[4.196087] (rensyu) StderrLine: {'line': b'      |                                                                    \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[4.196196] (rensyu) StderrLine: {'line': b'      |                                                                    \x1b[32m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\n'}
+[4.196280] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13\x1b[m\x1b[K,\n'}
+[4.196357] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/algorithm:74\x1b[m\x1b[K,\n'}
+[4.196447] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18\x1b[m\x1b[K,\n'}
+[4.196517] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.196580] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.196642] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.196711] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:4\x1b[m\x1b[K:\n'}
+[4.196983] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/functional:225:34:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::placeholders::_1\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.197091] (rensyu) StderrLine: {'line': b'  225 |     extern const _Placeholder<1> \x1b[01;36m\x1b[K_1\x1b[m\x1b[K;\n'}
+[4.197189] (rensyu) StderrLine: {'line': b'      |                                  \x1b[01;36m\x1b[K^~\x1b[m\x1b[K\n'}
+[4.197225] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.197256] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.197284] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.197310] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.197337] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.197363] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.197393] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.197424] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.197449] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.197475] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.197500] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:4\x1b[m\x1b[K:\n'}
+[4.197526] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rensyuRecive::topic_callback(const String&) const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.197553] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstatic assertion failed: First argument to logging macros must be an rclcpp::Logger\n'}
+[4.197578] (rensyu) StderrLine: {'line': b'   20 |     \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K("\xe3\x83\x87\xe3\x83\xbc\xe3\x82\xbf\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: \'%s\'", msg.data.c_str());\n'}
+[4.197605] (rensyu) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.197630] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:18:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KTimer\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ktimer_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.197657] (rensyu) StderrLine: {'line': b'   18 |             \x1b[01;31m\x1b[KTimer\x1b[m\x1b[K = this -> create_wall_timer(\n'}
+[4.197682] (rensyu) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.197707] (rensyu) StderrLine: {'line': b'      |             \x1b[32m\x1b[Ktimer_\x1b[m\x1b[K\n'}
+[4.197731] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:19:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kunable to find numeric literal operator \xe2\x80\x98\x1b[01m\x1b[Koperator""ms\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.197757] (rensyu) StderrLine: {'line': b'   19 |                 \x1b[01;31m\x1b[K500ms\x1b[m\x1b[K, bind(&rensyuSend::TimerCallback, this));\n'}
+[4.197781] (rensyu) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.197806] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[4.197841] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[4.197868] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[4.197895] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[4.197920] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[4.197944] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[4.197970] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[4.197995] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[4.198019] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[4.198044] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[4.198070] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[4.198095] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:4\x1b[m\x1b[K:\n'}
+[4.198121] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Krequest for member \xe2\x80\x98\x1b[01m\x1b[Kget_name\x1b[m\x1b[K\xe2\x80\x99 in \xe2\x80\x98\x1b[01m\x1b[K("\\37777777743\\37777777603\\37777777607\\37777777743\\37777777603\\37777777674\\37777777743\\37777777602\\37777777677\\37777777743\\37777777601\\37777777614\\37777777745\\37777777617\\37777777627\\37777777744\\37777777677\\37777777641\\37777777743\\37777777601\\37777777625\\37777777743\\37777777602\\37777777614\\37777777743\\37777777601\\37777777676\\37777777743\\37777777601\\37777777627\\37777777743\\37777777601\\37777777637: \\\'%s\\\'")\x1b[m\x1b[K\xe2\x80\x99, which is of non-class type \xe2\x80\x98\x1b[01m\x1b[Kconst char [40]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.198152] (rensyu) StderrLine: {'line': b'   20 |     \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K("\xe3\x83\x87\xe3\x83\xbc\xe3\x82\xbf\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: \'%s\'", msg.data.c_str());\n'}
+[4.198178] (rensyu) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.198203] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Krequest for member \xe2\x80\x98\x1b[01m\x1b[Kget_name\x1b[m\x1b[K\xe2\x80\x99 in \xe2\x80\x98\x1b[01m\x1b[K("\\37777777743\\37777777603\\37777777607\\37777777743\\37777777603\\37777777674\\37777777743\\37777777602\\37777777677\\37777777743\\37777777601\\37777777614\\37777777745\\37777777617\\37777777627\\37777777744\\37777777677\\37777777641\\37777777743\\37777777601\\37777777625\\37777777743\\37777777602\\37777777614\\37777777743\\37777777601\\37777777676\\37777777743\\37777777601\\37777777627\\37777777743\\37777777601\\37777777637: \\\'%s\\\'")\x1b[m\x1b[K\xe2\x80\x99, which is of non-class type \xe2\x80\x98\x1b[01m\x1b[Kconst char [40]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.198230] (rensyu) StderrLine: {'line': b'   20 |     \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K("\xe3\x83\x87\xe3\x83\xbc\xe3\x82\xbf\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: \'%s\'", msg.data.c_str());\n'}
+[4.198256] (rensyu) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.199138] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rensyuSend::TimerCallback()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.199221] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:24:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstring\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.199261] (rensyu) StderrLine: {'line': b'   24 |         \x1b[01;31m\x1b[Kstring\x1b[m\x1b[K input;\n'}
+[4.199295] (rensyu) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.199890] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:24:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Ksuggested alternatives:\n'}
+[4.199960] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iosfwd:39\x1b[m\x1b[K,\n'}
+[4.200001] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:38\x1b[m\x1b[K,\n'}
+[4.200037] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[4.200067] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[4.200098] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:1\x1b[m\x1b[K:\n'}
+[4.200127] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/stringfwd.h:79:33:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::string\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.200159] (rensyu) StderrLine: {'line': b'   79 |   typedef basic_string<char>    \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K;\n'}
+[4.200187] (rensyu) StderrLine: {'line': b'      |                                 \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.200215] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[4.200242] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[4.200280] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[4.200366] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[4.200411] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[4.200442] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:1\x1b[m\x1b[K:\n'}
+[4.200532] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/string:67:11:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::pmr::string\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.200561] (rensyu) StderrLine: {'line': b'   67 |     using \x1b[01;36m\x1b[Kstring\x1b[m\x1b[K    = basic_string<char>;\n'}
+[4.200588] (rensyu) StderrLine: {'line': b'      |           \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.200615] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:25:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcout\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstd::cout\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.200648] (rensyu) StderrLine: {'line': b'   25 |         \x1b[01;31m\x1b[Kcout\x1b[m\x1b[K << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x82\x92\xe5\x85\xa5\xe5\x8a\x9b\xe3\x81\x97\xe3\x81\xa6\xe3\x81\x8f\xe3\x81\xa0\xe3\x81\x95\xe3\x81\x84\xe3\x80\x82" << endl;\n'}
+[4.200720] (rensyu) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.200748] (rensyu) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kstd::cout\x1b[m\x1b[K\n'}
+[4.200775] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:1\x1b[m\x1b[K:\n'}
+[4.200802] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/iostream:61:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::cout\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.200836] (rensyu) StderrLine: {'line': b'   61 |   extern ostream \x1b[01;36m\x1b[Kcout\x1b[m\x1b[K;          /// Linked to standard output\n'}
+[4.200862] (rensyu) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.200888] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:25:53:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kendl\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstd::endl\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.200915] (rensyu) StderrLine: {'line': b'   25 |         cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x82\x92\xe5\x85\xa5\xe5\x8a\x9b\xe3\x81\x97\xe3\x81\xa6\xe3\x81\x8f\xe3\x81\xa0\xe3\x81\x95\xe3\x81\x84\xe3\x80\x82" << \x1b[01;31m\x1b[Kendl\x1b[m\x1b[K;\n'}
+[4.200941] (rensyu) StderrLine: {'line': b'      |                                                     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.200967] (rensyu) StderrLine: {'line': b'      |                                                     \x1b[32m\x1b[Kstd::endl\x1b[m\x1b[K\n'}
+[4.200993] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[4.201019] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:1\x1b[m\x1b[K:\n'}
+[4.201045] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/ostream:684:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::endl\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.201074] (rensyu) StderrLine: {'line': b'  684 |     \x1b[01;36m\x1b[Kendl\x1b[m\x1b[K(basic_ostream<_CharT, _Traits>& __os)\n'}
+[4.201100] (rensyu) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.201126] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:26:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcin\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kstd::cin\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.201152] (rensyu) StderrLine: {'line': b'   26 |         getline(\x1b[01;31m\x1b[Kcin\x1b[m\x1b[K, input);\n'}
+[4.201178] (rensyu) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.201204] (rensyu) StderrLine: {'line': b'      |                 \x1b[32m\x1b[Kstd::cin\x1b[m\x1b[K\n'}
+[4.201229] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:1\x1b[m\x1b[K:\n'}
+[4.201255] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/iostream:60:18:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd::cin\x1b[m\x1b[K\xe2\x80\x99 declared here\n'}
+[4.201281] (rensyu) StderrLine: {'line': b'   60 |   extern istream \x1b[01;36m\x1b[Kcin\x1b[m\x1b[K;           /// Linked to standard input\n'}
+[4.201306] (rensyu) StderrLine: {'line': b'      |                  \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[4.203729] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:26:22:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kinput\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.203832] (rensyu) StderrLine: {'line': b'   26 |         getline(cin, \x1b[01;31m\x1b[Kinput\x1b[m\x1b[K);\n'}
+[4.203899] (rensyu) StderrLine: {'line': b'      |                      \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[4.203965] (rensyu) StderrLine: {'line': b'      |                      \x1b[32m\x1b[Kint\x1b[m\x1b[K\n'}
+[4.206865] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_send.cpp:29:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KSender\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.207040] (rensyu) StderrLine: {'line': b'   29 |         \x1b[01;31m\x1b[KSender\x1b[m\x1b[K -> publish(message);\n'}
+[4.207132] (rensyu) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.211844] (-) TimerEvent: {}
+[4.312141] (-) TimerEvent: {}
+[4.412501] (-) TimerEvent: {}
+[4.481328] (rensyu) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1\n'}
+[4.481663] (rensyu) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2\n'}
+[4.481772] (rensyu) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[4.512619] (-) TimerEvent: {}
+[4.608929] (rensyu) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rensyu_send.dir/build.make:76: CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o] Error 1\n'}
+[4.609175] (rensyu) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rensyu_send.dir/all] Error 2\n'}
+[4.609369] (rensyu) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.612454] (rensyu) CommandEnded: {'returncode': 2}
+[4.612865] (-) TimerEvent: {}
+[4.622461] (rensyu) JobEnded: {'identifier': 'rensyu', 'rc': 2}
+[4.632862] (-) EventReactorShutdown: {}

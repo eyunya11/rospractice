@@ -1,0 +1,13 @@
+[35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[ 50%] Built target rensyu_recive
+[ 75%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m
+[01m[K/rosProjects/rensyu/src/rensyu_send.cpp:[m[K In member function ‘[01m[Kvoid rensyuSend::TimerCallback()[m[K’:
+[01m[K/rosProjects/rensyu/src/rensyu_send.cpp:35:19:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before string constant
+   35 |         std::cout [01;31m[K"メッセージが送信されました: "[m[K + input << std::endl;
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/rosProjects/rensyu/src/rensyu_send.cpp:35:14:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   35 |         [01;35m[Kstd::cout[m[K "メッセージが送信されました: " + input << std::endl;
+      |         [01;35m[K~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/rensyu_send.dir/build.make:76: CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rensyu_send.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

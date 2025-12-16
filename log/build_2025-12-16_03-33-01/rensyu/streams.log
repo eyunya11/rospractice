@@ -1,0 +1,166 @@
+[0.021s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /rosProjects/rensyu -DCMAKE_INSTALL_PREFIX=/rosProjects/rensyu/install/rensyu
+[0.322s] -- The C compiler identification is GNU 11.4.0
+[0.413s] -- The CXX compiler identification is GNU 11.4.0
+[0.434s] -- Detecting C compiler ABI info
+[0.599s] -- Detecting C compiler ABI info - done
+[0.609s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.611s] -- Detecting C compile features
+[0.611s] -- Detecting C compile features - done
+[0.618s] -- Detecting CXX compiler ABI info
+[0.858s] -- Detecting CXX compiler ABI info - done
+[0.867s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.867s] -- Detecting CXX compile features
+[0.868s] -- Detecting CXX compile features - done
+[0.880s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.116s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.298s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.390s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.401s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.419s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.446s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.478s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.567s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.573s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.791s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.925s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.001s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.028s] -- Looking for pthread.h
+[2.140s] -- Looking for pthread.h - found
+[2.140s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.248s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.249s] -- Found Threads: TRUE  
+[2.354s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.468s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.468s] -- Configured cppcheck include dirs: 
+[2.468s] -- Configured cppcheck exclude dirs and/or files: 
+[2.470s] -- Added test 'lint_cmake' to check CMake code style
+[2.478s] -- Added test 'uncrustify' to check C / C++ code style
+[2.478s] -- Configured uncrustify additional arguments: 
+[2.479s] -- Added test 'xmllint' to check XML markup files
+[2.480s] -- Configuring done
+[2.490s] -- Generating done
+[2.493s] -- Build files have been written to: /rosProjects/rensyu/build/rensyu
+[2.502s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /rosProjects/rensyu -DCMAKE_INSTALL_PREFIX=/rosProjects/rensyu/install/rensyu
+[2.505s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16
+[2.559s] [ 25%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[2.559s] [ 50%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m
+[4.192s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:[m[K In constructor ‘[01m[KrensyuSend::rensyuSend()[m[K’:
+[4.192s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:16:13:[m[K [01;31m[Kerror: [m[K‘[01m[KSender[m[K’ was not declared in this scope
+[4.192s]    16 |             [01;31m[KSender[m[K = this -> create_publisher<std_msgs::msg::String>("rensyu",10);
+[4.192s]       |             [01;31m[K^~~~~~[m[K
+[4.195s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In constructor ‘[01m[KrensyuRecive::rensyuRecive()[m[K’:
+[4.195s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:14:68:[m[K [01;31m[Kerror: [m[K‘[01m[K_1[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::placeholders::_1[m[K’?
+[4.196s]    14 |       "rensyu", 10, std::bind(&rensyuRecive::topic_callback, this, [01;31m[K_1[m[K));
+[4.196s]       |                                                                    [01;31m[K^~[m[K
+[4.196s]       |                                                                    [32m[Kstd::placeholders::_1[m[K
+[4.196s] In file included from [01m[K/usr/include/c++/11/pstl/glue_algorithm_defs.h:13[m[K,
+[4.196s]                  from [01m[K/usr/include/c++/11/algorithm:74[m[K,
+[4.196s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:18[m[K,
+[4.196s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.196s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.196s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.197s]                  from [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:4[m[K:
+[4.197s] [01m[K/usr/include/c++/11/functional:225:34:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::placeholders::_1[m[K’ declared here
+[4.197s]   225 |     extern const _Placeholder<1> [01;36m[K_1[m[K;
+[4.197s]       |                                  [01;36m[K^~[m[K
+[4.197s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.197s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.197s]                  from [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:4[m[K:
+[4.197s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In member function ‘[01m[Kvoid rensyuRecive::topic_callback(const String&) const[m[K’:
+[4.197s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: First argument to logging macros must be an rclcpp::Logger
+[4.197s]    20 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: '%s'", msg.data.c_str());
+[4.197s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[4.197s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:18:13:[m[K [01;31m[Kerror: [m[K‘[01m[KTimer[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_[m[K’?
+[4.197s]    18 |             [01;31m[KTimer[m[K = this -> create_wall_timer(
+[4.197s]       |             [01;31m[K^~~~~[m[K
+[4.197s]       |             [32m[Ktimer_[m[K
+[4.197s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:19:17:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""ms[m[K’
+[4.197s]    19 |                 [01;31m[K500ms[m[K, bind(&rensyuSend::TimerCallback, this));
+[4.198s]       |                 [01;31m[K^~~~~[m[K
+[4.198s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.198s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.198s]                  from [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:4[m[K:
+[4.198s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kget_name[m[K’ in ‘[01m[K("\37777777743\37777777603\37777777607\37777777743\37777777603\37777777674\37777777743\37777777602\37777777677\37777777743\37777777601\37777777614\37777777745\37777777617\37777777627\37777777744\37777777677\37777777641\37777777743\37777777601\37777777625\37777777743\37777777602\37777777614\37777777743\37777777601\37777777676\37777777743\37777777601\37777777627\37777777743\37777777601\37777777637: \'%s\'")[m[K’, which is of non-class type ‘[01m[Kconst char [40][m[K’
+[4.198s]    20 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: '%s'", msg.data.c_str());
+[4.198s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[4.198s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:20:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kget_name[m[K’ in ‘[01m[K("\37777777743\37777777603\37777777607\37777777743\37777777603\37777777674\37777777743\37777777602\37777777677\37777777743\37777777601\37777777614\37777777745\37777777617\37777777627\37777777744\37777777677\37777777641\37777777743\37777777601\37777777625\37777777743\37777777602\37777777614\37777777743\37777777601\37777777676\37777777743\37777777601\37777777627\37777777743\37777777601\37777777637: \'%s\'")[m[K’, which is of non-class type ‘[01m[Kconst char [40][m[K’
+[4.198s]    20 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: '%s'", msg.data.c_str());
+[4.198s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[4.199s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:[m[K In member function ‘[01m[Kvoid rensyuSend::TimerCallback()[m[K’:
+[4.199s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:24:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ was not declared in this scope
+[4.199s]    24 |         [01;31m[Kstring[m[K input;
+[4.199s]       |         [01;31m[K^~~~~~[m[K
+[4.200s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:24:9:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[4.200s] In file included from [01m[K/usr/include/c++/11/iosfwd:39[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/ios:38[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/ostream:38[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[4.200s]                  from [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:1[m[K:
+[4.200s] [01m[K/usr/include/c++/11/bits/stringfwd.h:79:33:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::string[m[K’
+[4.200s]    79 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+[4.200s]       |                                 [01;36m[K^~~~~~[m[K
+[4.200s] In file included from [01m[K/usr/include/c++/11/bits/locale_classes.h:40[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/bits/ios_base.h:41[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/ios:42[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/ostream:38[m[K,
+[4.200s]                  from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[4.200s]                  from [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:1[m[K:
+[4.200s] [01m[K/usr/include/c++/11/string:67:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::string[m[K’
+[4.200s]    67 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+[4.200s]       |           [01;36m[K^~~~~~[m[K
+[4.200s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:25:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcout[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::cout[m[K’?
+[4.200s]    25 |         [01;31m[Kcout[m[K << "メッセージを入力してください。" << endl;
+[4.200s]       |         [01;31m[K^~~~[m[K
+[4.200s]       |         [32m[Kstd::cout[m[K
+[4.201s] In file included from [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:1[m[K:
+[4.201s] [01m[K/usr/include/c++/11/iostream:61:18:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cout[m[K’ declared here
+[4.201s]    61 |   extern ostream [01;36m[Kcout[m[K;          /// Linked to standard output
+[4.201s]       |                  [01;36m[K^~~~[m[K
+[4.201s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:25:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kendl[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::endl[m[K’?
+[4.201s]    25 |         cout << "メッセージを入力してください。" << [01;31m[Kendl[m[K;
+[4.201s]       |                                                     [01;31m[K^~~~[m[K
+[4.201s]       |                                                     [32m[Kstd::endl[m[K
+[4.201s] In file included from [01m[K/usr/include/c++/11/iostream:39[m[K,
+[4.201s]                  from [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:1[m[K:
+[4.201s] [01m[K/usr/include/c++/11/ostream:684:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::endl[m[K’ declared here
+[4.201s]   684 |     [01;36m[Kendl[m[K(basic_ostream<_CharT, _Traits>& __os)
+[4.201s]       |     [01;36m[K^~~~[m[K
+[4.201s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:26:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcin[m[K’ was not declared in this scope; did you mean ‘[01m[Kstd::cin[m[K’?
+[4.201s]    26 |         getline([01;31m[Kcin[m[K, input);
+[4.201s]       |                 [01;31m[K^~~[m[K
+[4.201s]       |                 [32m[Kstd::cin[m[K
+[4.201s] In file included from [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:1[m[K:
+[4.201s] [01m[K/usr/include/c++/11/iostream:60:18:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::cin[m[K’ declared here
+[4.201s]    60 |   extern istream [01;36m[Kcin[m[K;           /// Linked to standard input
+[4.201s]       |                  [01;36m[K^~~[m[K
+[4.204s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:26:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kinput[m[K’ was not declared in this scope; did you mean ‘[01m[Kint[m[K’?
+[4.204s]    26 |         getline(cin, [01;31m[Kinput[m[K);
+[4.204s]       |                      [01;31m[K^~~~~[m[K
+[4.204s]       |                      [32m[Kint[m[K
+[4.207s] [01m[K/rosProjects/rensyu/src/rensyu_send.cpp:29:9:[m[K [01;31m[Kerror: [m[K‘[01m[KSender[m[K’ was not declared in this scope
+[4.207s]    29 |         [01;31m[KSender[m[K -> publish(message);
+[4.207s]       |         [01;31m[K^~~~~~[m[K
+[4.481s] gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1
+[4.481s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2
+[4.482s] gmake[1]: *** Waiting for unfinished jobs....
+[4.609s] gmake[2]: *** [CMakeFiles/rensyu_send.dir/build.make:76: CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o] Error 1
+[4.609s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/rensyu_send.dir/all] Error 2
+[4.609s] gmake: *** [Makefile:146: all] Error 2
+[4.612s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '2': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16

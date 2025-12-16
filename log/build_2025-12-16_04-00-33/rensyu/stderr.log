@@ -1,0 +1,7 @@
+[01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In member function ‘[01m[Kvoid rensyuRecive::topic_callback(const String&) const[m[K’:
+[01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:65:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kconst char*[m[K’ and ‘[01m[K<unresolved overloaded function type>[m[K’ to binary ‘[01m[Koperator<<[m[K’
+   22 |     std::cout << "データが受信されました: %s", [01;31m[Kmsg.data.c_str() << std::endl[m[K;
+      |                                                [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

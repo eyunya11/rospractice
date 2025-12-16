@@ -1,0 +1,17 @@
+/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send
+/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive
+/rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/package_run_dependencies/rensyu
+/rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/parent_prefix_path/rensyu
+/rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.sh
+/rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.dsv
+/rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.sh
+/rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.dsv
+/rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.bash
+/rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.sh
+/rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.zsh
+/rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.dsv
+/rosProjects/rensyu/install/rensyu/share/rensyu/package.dsv
+/rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/packages/rensyu
+/rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig.cmake
+/rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig-version.cmake
+/rosProjects/rensyu/install/rensyu/share/rensyu/package.xml

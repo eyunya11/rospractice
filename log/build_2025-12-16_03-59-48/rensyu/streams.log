@@ -1,0 +1,43 @@
+[0.023s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16
+[0.090s] [35m[1mConsolidate compiler generated dependencies of target rensyu_recive[0m
+[0.120s] [ 25%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m
+[0.123s] [ 50%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[2.740s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.740s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.741s]                  from [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:4[m[K:
+[2.741s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In member function ‘[01m[Kvoid rensyuRecive::topic_callback(const String&) const[m[K’:
+[2.741s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:5:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: First argument to logging macros must be an rclcpp::Logger
+[2.741s]    22 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: %s", msg.data.c_str());
+[2.741s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.741s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.741s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.742s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.742s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.742s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.742s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.742s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.742s]                  from [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:4[m[K:
+[2.742s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kget_name[m[K’ in ‘[01m[K("\37777777743\37777777603\37777777607\37777777743\37777777603\37777777674\37777777743\37777777602\37777777677\37777777743\37777777601\37777777614\37777777745\37777777617\37777777627\37777777744\37777777677\37777777641\37777777743\37777777601\37777777625\37777777743\37777777602\37777777614\37777777743\37777777601\37777777676\37777777743\37777777601\37777777627\37777777743\37777777601\37777777637: %s")[m[K’, which is of non-class type ‘[01m[Kconst char [38][m[K’
+[2.742s]    22 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: %s", msg.data.c_str());
+[2.742s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.742s] [01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kget_name[m[K’ in ‘[01m[K("\37777777743\37777777603\37777777607\37777777743\37777777603\37777777674\37777777743\37777777602\37777777677\37777777743\37777777601\37777777614\37777777745\37777777617\37777777627\37777777744\37777777677\37777777641\37777777743\37777777601\37777777625\37777777743\37777777602\37777777614\37777777743\37777777601\37777777676\37777777743\37777777601\37777777627\37777777743\37777777601\37777777637: %s")[m[K’, which is of non-class type ‘[01m[Kconst char [38][m[K’
+[2.742s]    22 |     [01;31m[KRCLCPP_INFO[m[K("データが受信されました: %s", msg.data.c_str());
+[2.742s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[4.021s] [ 75%] [32m[1mLinking CXX executable rensyu_send[0m
+[4.158s] [ 75%] Built target rensyu_send
+[4.330s] gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1
+[4.330s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2
+[4.331s] gmake: *** [Makefile:146: all] Error 2
+[4.333s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '2': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16

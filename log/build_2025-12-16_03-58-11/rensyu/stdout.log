@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[ 75%] Built target rensyu_send
+[100%] [32m[1mLinking CXX executable rensyu_recive[0m
+[100%] Built target rensyu_recive
+-- Install configuration: ""
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send
+-- Installing: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive
+-- Set runtime path of "/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive" to ""
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/package_run_dependencies/rensyu
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/parent_prefix_path/rensyu
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.sh
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.dsv
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.sh
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.dsv
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.bash
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.sh
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.zsh
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.dsv
+-- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/package.dsv
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/packages/rensyu
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig.cmake
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig-version.cmake
+-- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/package.xml

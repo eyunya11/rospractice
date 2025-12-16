@@ -1,0 +1,12 @@
+[35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[35m[1mConsolidate compiler generated dependencies of target rensyu_recive[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o[0m
+[ 75%] Built target rensyu_send
+[01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:[m[K In member function ‘[01m[Kvoid rensyuRecive::topic_callback(const String&) const[m[K’:
+[01m[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:56:[m[K [01;31m[Kerror: [m[K‘[01m[KTostring[m[K’ is not a member of ‘[01m[Kstd[m[K’; did you mean ‘[01m[Kto_string[m[K’?
+   22 |     std::cout << "メッセージが受信されました: " + std::[01;31m[KTostring[m[K(msg.data.c_str()) << std::endl;
+      |                                                        [01;31m[K^~~~~~~~[m[K
+      |                                                        [32m[Kto_string[m[K
+gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

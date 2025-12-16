@@ -1,0 +1,28 @@
+[0.023s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16
+[0.091s] [35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[0.121s] [ 50%] Built target rensyu_recive
+[0.124s] [ 75%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m
+[3.585s] [100%] [32m[1mLinking CXX executable rensyu_send[0m
+[3.698s] [100%] Built target rensyu_send
+[3.708s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /rosProjects/rensyu/build/rensyu -- -j16 -l16
+[3.716s] Invoking command in '/rosProjects/rensyu/build/rensyu': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /rosProjects/rensyu/build/rensyu
+[3.724s] -- Install configuration: ""
+[3.724s] -- Installing: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send
+[3.725s] -- Set runtime path of "/rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_send" to ""
+[3.725s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/lib/rensyu/rensyu_recive
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/package_run_dependencies/rensyu
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/parent_prefix_path/rensyu
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.sh
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/ament_prefix_path.dsv
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.sh
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/environment/path.dsv
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.bash
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.sh
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.zsh
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/local_setup.dsv
+[3.726s] -- Installing: /rosProjects/rensyu/install/rensyu/share/rensyu/package.dsv
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/ament_index/resource_index/packages/rensyu
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig.cmake
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/cmake/rensyuConfig-version.cmake
+[3.726s] -- Up-to-date: /rosProjects/rensyu/install/rensyu/share/rensyu/package.xml
+[3.728s] Invoked command in '/rosProjects/rensyu/build/rensyu' returned '0': BYOBU_DATE=%Y-%m-%d CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /rosProjects/rensyu/build/rensyu

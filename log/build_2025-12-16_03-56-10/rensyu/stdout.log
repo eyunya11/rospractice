@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target rensyu_send[0m
+[ 50%] Built target rensyu_recive
+[ 75%] [32mBuilding CXX object CMakeFiles/rensyu_send.dir/src/rensyu_send.cpp.o[0m

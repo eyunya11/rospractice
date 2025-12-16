@@ -1,0 +1,151 @@
+[0.000000] (-) TimerEvent: {}
+[0.000246] (rensyu) JobQueued: {'identifier': 'rensyu', 'dependencies': OrderedDict()}
+[0.000282] (rensyu) JobStarted: {'identifier': 'rensyu'}
+[0.015947] (rensyu) JobProgress: {'identifier': 'rensyu', 'progress': 'cmake'}
+[0.016823] (rensyu) JobProgress: {'identifier': 'rensyu', 'progress': 'build'}
+[0.017680] (rensyu) Command: {'cmd': ['/usr/bin/cmake', '--build', '/rosProjects/rensyu/build/rensyu', '--', '-j16', '-l16'], 'cwd': '/rosProjects/rensyu/build/rensyu', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('TMUX', '/tmp/tmux-0/default,75,1'), ('BYOBU_SED', 'sed'), ('BYOBU_LIGHT', '\\#EEEEEE'), ('BYOBU_EDITOR', 'sensible-editor'), ('HOSTNAME', 'mypc-Inspiron-14-5445'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('BYOBU_TIME', '%H:%M:%S'), ('OLDPWD', '/rosProjects/rensyu/src'), ('TERM_PROGRAM_VERSION', '3.2a'), ('ROS_PYTHON_VERSION', '3'), ('BYOBU_PREFIX', '/usr'), ('BYOBU_WINDOW_NAME', '-'), ('COLCON_PREFIX_PATH', '/rosProjects/rensyu/install:/rosProjects/hoge/src/cpp_pubsub/install'), ('ROS_DISTRO', 'humble'), ('BYOBU_TERM', 'screen-256color'), ('BYOBU_ULIMIT', 'ulimit'), ('BYOBU_HIGHLIGHT', '\\#DD4814'), ('BYOBU_ACCENT', '\\#75507B'), ('BYOBU_CHARMAP', 'UTF-8'), ('BYOBU_READLINK', 'readlink'), ('BYOBU_DISTRO', 'Ubuntu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'screen-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'tmux'), ('AMENT_PREFIX_PATH', '/rosProjects/rensyu/install/rensyu:/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('BYOBU_DATE', '%Y-%m-%d'), ('BYOBU_PYTHON', 'python3'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('BYOBU_CONFIG_DIR', '/root/.byobu'), ('BYOBU_PAGER', 'sensible-pager'), ('BYOBU_DARK', '\\#333333'), ('BYOBU_RUN_DIR', '/dev/shm/byobu--2NADKu5o'), ('PWD', '/rosProjects/rensyu/build/rensyu'), ('LC_ALL', 'C.UTF-8'), ('BYOBU_BACKEND', 'tmux'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('TMUX_PANE', '%1'), ('CMAKE_PREFIX_PATH', '/rosProjects/rensyu/install/rensyu:/rosProjects/hoge/src/cpp_pubsub/install/cpp_pubsub:/opt/ros/humble'), ('BYOBU_TTY', '/dev/pts/0')]), 'shell': False}
+[0.092765] (rensyu) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target rensyu_recive\x1b[0m\n'}
+[0.098535] (-) TimerEvent: {}
+[0.122880] (rensyu) StdoutLine: {'line': b'[ 50%] Built target rensyu_send\n'}
+[0.126016] (rensyu) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o\x1b[0m\n'}
+[0.198691] (-) TimerEvent: {}
+[0.299114] (-) TimerEvent: {}
+[0.399586] (-) TimerEvent: {}
+[0.500068] (-) TimerEvent: {}
+[0.600530] (-) TimerEvent: {}
+[0.701014] (-) TimerEvent: {}
+[0.801518] (-) TimerEvent: {}
+[0.902020] (-) TimerEvent: {}
+[1.002516] (-) TimerEvent: {}
+[1.102950] (-) TimerEvent: {}
+[1.203397] (-) TimerEvent: {}
+[1.303835] (-) TimerEvent: {}
+[1.404272] (-) TimerEvent: {}
+[1.504821] (-) TimerEvent: {}
+[1.605264] (-) TimerEvent: {}
+[1.705718] (-) TimerEvent: {}
+[1.806116] (-) TimerEvent: {}
+[1.906458] (-) TimerEvent: {}
+[2.006797] (-) TimerEvent: {}
+[2.107207] (-) TimerEvent: {}
+[2.177580] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid rensyuRecive::topic_callback(const String&) const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.177843] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kto_string(const char*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.177921] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + \x1b[01;31m\x1b[Kstd::to_string(msg.data.c_str())\x1b[m\x1b[K << std::endl;\n'}
+[2.178138] (rensyu) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.178348] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.178484] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.178531] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.178571] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.178612] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.178651] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.178690] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.178739] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6660:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.178777] (rensyu) StderrLine: {'line': b' 6660 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(int __val)\n'}
+[2.178814] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.178849] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6660:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.178885] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.178926] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.178971] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.179009] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.179047] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.179085] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.179124] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.179162] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.179203] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.179243] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.179282] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.179321] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.179366] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6671:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(unsigned int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.179412] (rensyu) StderrLine: {'line': b' 6671 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(unsigned __val)\n'}
+[2.179449] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.179498] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6671:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.179540] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kunsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.179590] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.179633] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.179672] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.179719] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.179762] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.179810] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.179855] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.179899] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.179937] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.179978] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.180018] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.180059] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6679:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(long int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.180100] (rensyu) StderrLine: {'line': b' 6679 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(long __val)\n'}
+[2.180141] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.180182] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6679:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.180223] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Klong int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.180269] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.180310] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.180348] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.180465] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.180603] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.180695] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.180772] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.180841] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.180910] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.180975] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.181038] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.181100] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6690:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(long unsigned int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.181175] (rensyu) StderrLine: {'line': b' 6690 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(unsigned long __val)\n'}
+[2.181250] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.181321] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6690:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.181404] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.181490] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.181555] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.181603] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.181633] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.181663] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.181688] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.181712] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.181736] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.181761] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.181785] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.181809] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.181834] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6698:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(long long int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.181859] (rensyu) StderrLine: {'line': b' 6698 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(long long __val)\n'}
+[2.181883] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.181910] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6698:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.181935] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Klong long int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.181963] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.181988] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.182012] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.182037] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.182061] (rensyu) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[2.182088] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/locale_classes.h:40\x1b[m\x1b[K,\n'}
+[2.182112] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/bits/ios_base.h:41\x1b[m\x1b[K,\n'}
+[2.182136] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ios:42\x1b[m\x1b[K,\n'}
+[2.182160] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/ostream:38\x1b[m\x1b[K,\n'}
+[2.182184] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iostream:39\x1b[m\x1b[K,\n'}
+[2.182208] (rensyu) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:1\x1b[m\x1b[K:\n'}
+[2.182232] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6710:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::string std::__cxx11::to_string(long long unsigned int)\x1b[m\x1b[K\xe2\x80\x99 (near match)\n'}
+[2.182256] (rensyu) StderrLine: {'line': b' 6710 |   \x1b[01;36m\x1b[Kto_string\x1b[m\x1b[K(unsigned long long __val)\n'}
+[2.182281] (rensyu) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.182305] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6710:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  conversion of argument 1 would be ill-formed:\n'}
+[2.182330] (rensyu) StderrLine: {'line': b'\x1b[01m\x1b[K/rosProjects/rensyu/src/rensyu_recive.cpp:22:80:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid conversion from \xe2\x80\x98\x1b[01m\x1b[Kconst char*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Klong long unsigned int\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;31m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive\x07-fpermissive\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.182355] (rensyu) StderrLine: {'line': b'   22 |     std::cout << "\xe3\x83\xa1\xe3\x83\x83\xe3\x82\xbb\xe3\x83\xbc\xe3\x82\xb8\xe3\x81\x8c\xe5\x8f\x97\xe4\xbf\xa1\xe3\x81\x95\xe3\x82\x8c\xe3\x81\xbe\xe3\x81\x97\xe3\x81\x9f: " + std::to_string(\x1b[01;31m\x1b[Kmsg.data.c_str()\x1b[m\x1b[K) << std::endl;\n'}
+[2.182387] (rensyu) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[2.182411] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.182435] (rensyu) StderrLine: {'line': b'      |                                                                                \x1b[01;31m\x1b[Kconst char*\x1b[m\x1b[K\n'}
+[2.207322] (-) TimerEvent: {}
+[2.307725] (-) TimerEvent: {}
+[2.408065] (-) TimerEvent: {}
+[2.508416] (-) TimerEvent: {}
+[2.608751] (-) TimerEvent: {}
+[2.709086] (-) TimerEvent: {}
+[2.809403] (-) TimerEvent: {}
+[2.909735] (-) TimerEvent: {}
+[3.010086] (-) TimerEvent: {}
+[3.110438] (-) TimerEvent: {}
+[3.210791] (-) TimerEvent: {}
+[3.311135] (-) TimerEvent: {}
+[3.411475] (-) TimerEvent: {}
+[3.511817] (-) TimerEvent: {}
+[3.612167] (-) TimerEvent: {}
+[3.630682] (rensyu) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rensyu_recive.dir/build.make:76: CMakeFiles/rensyu_recive.dir/src/rensyu_recive.cpp.o] Error 1\n'}
+[3.630913] (rensyu) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/rensyu_recive.dir/all] Error 2\n'}
+[3.631278] (rensyu) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.633984] (rensyu) CommandEnded: {'returncode': 2}
+[3.643472] (rensyu) JobEnded: {'identifier': 'rensyu', 'rc': 2}
+[3.654422] (-) EventReactorShutdown: {}
